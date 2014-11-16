@@ -1,10 +1,6 @@
 # Ubuntu Setup
 
 ## RVM and Ruby Installation:
-  * Install dependencies:
-```bash
-      $ sudo apt-get install git curl patch build-essential
-```
   * Install RVM:
 ```bash
       $ curl -#L https://get.rvm.io | bash -s stable --autolibs=3 --auto-dotfiles
