@@ -9,8 +9,6 @@
 * [Git](http://git-scm.com/book)
 
 * [Vim](http://vimdoc.sourceforge.net/htmldoc/)
-  * Learning the Vi and Vim Editors
-  * Practical Vim
   * [Vimcasts](http://vimcasts.org/)
   * [Vi/Vim Cheat Sheet](http://www.viemu.com/vi-vim-cheat-sheet.gif)
     * Plugins
@@ -29,19 +27,16 @@
   * [Ubuntu](http://www.ubuntu.com/desktop)
     * [Ask Ubuntu](http://askubuntu.com/)
     * [Ubuntu Forums](http://ubuntuforums.org/)
-    * [Ubuntu Server Documentation](https://help.ubuntu.com/12.04/serverguide/)
+    * [Ubuntu Server Documentation](https://help.ubuntu.com/14.04/serverguide/)
   * [CentOS](http://www.centos.org/)
 
 ## Development:
   * [Ruby and Ruby on Rails](http://guides.rubyonrails.org/)
-  * [Rails API](http://api.rubyonrails.org/v3.2.0/)
-  * [RubyDoc](http://ruby-doc.org/core-1.9.3/)
+  * [Rails API](http://api.rubyonrails.org/)
+  * [RubyDoc](http://ruby-doc.org/)
   * [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide)
   * [Rails Style Guide](https://github.com/bbatsov/rails-style-guide)
   * [Rails tutorial](http://ruby.railstutorial.org/ruby-on-rails-tutorial-book)
-  * The Pickaxe
-  * Behavior Driven Development: RSpec and Cucumber
-
 
 ## Database:
   * [Postgres](http://www.postgresql.org/docs/9.4/interactive/index.html)
@@ -49,4 +44,4 @@
 ## Systems Administration and Deployment:
   * [Nagios](http://www.nagios.org/documentation)
   * [Capistrano](http://capistranorb.com/)
-  * Chef
+  * [Chef](http://docs.getchef.com/ )
