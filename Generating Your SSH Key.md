@@ -5,10 +5,11 @@
   * [Multi-Factor Authentication](http://en.wikipedia.org/wiki/Multi-factor_authentication)
 
 ## PKI Do's and Don'ts:
-  * **DO NOT WRITE YOUR PASSPHRASE IN A PUBLICLY READABLE PLACE.**
-  * **DO NOT SHARE YOUR PASSPHRASE WITH ANYONE.**
-  * **DO NOT SHARE YOUR PRIVATE KEY WITH ANYONE!**
-  * **DO, however, share your public key.**
+  * **DO NOT** write you passphrase in a publicly-readable place.
+  * **DO NOT** share your passphrase with anyone.
+  * **DO NOT** write your private key in a publicly-readable place.
+  * **DO NOT** share your private key with anyone.
+  * **DO** share your public key.
 
 ## Creating and Using Your Key:
   * Generate the keypair:
