@@ -5,8 +5,9 @@
   * [Multi-Factor Authentication](http://en.wikipedia.org/wiki/Multi-factor_authentication)
 
 ## PKI Do's and Don'ts:
-  * **DO NOT** write you passphrase in a publicly-readable place.
+  * **DO NOT** write your passphrase in a publicly-readable place.
   * **DO NOT** share your passphrase with anyone.
+  * **DO NOT use a blank passphrase.
   * **DO NOT** write your private key in a publicly-readable place.
   * **DO NOT** share your private key with anyone.
   * **DO** share your public key.
@@ -17,7 +18,6 @@
       $ cd ~/.ssh
       $ ssh-keygen -C "your.email.address@domain.tld" -f ./firstname-lastname
 ```
-    **DO NOT USE A BLANK PASSPHRASE.**
   * Configure your local SSH client to use the privatekey:
 ```bash
       $ echo "IdentityFile ~/.ssh/firstname-lastnme" >> ~/.ssh/config
