@@ -6,12 +6,12 @@
       $ curl -#L https://get.rvm.io | bash -s stable --autolibs=3 --auto-dotfiles
       $ source $HOME/.rvm/scripts/rvm
 ```
-  * Install Ruby 2.1.4 using RVM:
+  * Install Ruby using RVM:
 ```bash
-      $ rvm install ruby-2.1.4
-      $ rvm use 2.1.4
+      $ rvm install ruby-version.number
+      $ rvm use version.number
 ```
   * Create gemset, etc.:
 ```bash
-      $ rvm use 1.9.3@project_name --create
+      $ rvm use version.number@project_name --create
 ```
