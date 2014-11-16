@@ -7,7 +7,7 @@
 ## PKI Do's and Don'ts:
   * **DO NOT** write your passphrase in a publicly-readable place.
   * **DO NOT** share your passphrase with anyone.
-  * **DO NOT use a blank passphrase.
+  * **DO NOT** use a blank passphrase.
   * **DO NOT** write your private key in a publicly-readable place.
   * **DO NOT** share your private key with anyone.
   * **DO** share your public key.
