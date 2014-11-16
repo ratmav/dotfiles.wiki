@@ -1,6 +1,6 @@
 Welcome to the dotfiles wiki!
 
-* [Environment Setup](Environment Setup)
+* Development Setup
   * [Ubuntu Setup](Ubuntu Setup)
 
 * [Tools](Tools)
