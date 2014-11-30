@@ -2,6 +2,7 @@
 
 * Development Setup
   * [Ubuntu Setup](Ubuntu Setup)
+  * [Project-Specific Git Emails](Project-Specific Git Emails)
 
 * [Generating Your SSH Key](Generating Your SSH Key)
 
