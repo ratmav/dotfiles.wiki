@@ -40,8 +40,7 @@
 
 ```bash
       $ rbenv install ruby.version-patch
-      # NOTE: Only use "global" to set the default Ruby version when a ".ruby-version" file 
-      #       is not present.
+      # NOTE: Only use "global" to set the default Ruby version when a ".ruby-version" file is not present.
       $ rbenv global ruby.version-patch
       # NOTE: Bundler has to be installed for each new Ruby version.
       $ gem install bundler
