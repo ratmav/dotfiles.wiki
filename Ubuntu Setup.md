@@ -1,5 +1,7 @@
 # Ubuntu Setup
 
+_Tested on Ubuntu 14.04 LTS_
+
 ## Ruby and Bundler
 
 ### RVM: 
