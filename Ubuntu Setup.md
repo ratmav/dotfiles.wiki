@@ -49,11 +49,11 @@
       $ rbenv rehash
 ```
 
-  * A Note on rbenv and Binstubs
+  * A Note on rbenv and Binstubs:
 
     > Some gems include executable binaries, such as rails, rake, rspec, and pry. If the local environment has multiple versions of gems with executable binaries, Bundler will run the most recent version by default. To use the project-specific version of these gems, call `bundle exec <command>`. As a general rule, call gems using `bundle exec <command>` for all gems **except** for `rails`.
 
-  * A Note on Starting New Projects with Different Rails Versions
+  * A Note on Starting New Projects with Different Rails Versions:
 
     > To create a new project in an environment with multiple versions of Rails installed:
       ```bash
@@ -62,10 +62,34 @@ $ cd path/to/workspace/
 $ rails _rails.version_ new project_name
       ```
 
-  * A Note on Changing Ruby Versions
+  * A Note on Changing Ruby Versions:
 
     > `rbenv shell ruby.version.patch` sets the Ruby version for the current terminal session.
  
     > `rbenv local ruby.version.patch` sets the Ruby the Ruby version for the current directory by writing a `.ruby-version` file.
 
     > `rbenv global ruby.version.patch` sets the default Ruby version, which is used when something like the `.ruby-version` file is not present.
+
+## Node.js
+
+### Install Node.js:
+
+  * Add the NodeSource repositories:
+
+```bash
+      $ curl -sL https://deb.nodesource.com/setup | sudo bash -
+```
+
+  * Install Node.js:
+
+```bash
+      $ sudo apt-get install -y nodejs
+```
+
+### Install JSHint:
+
+  * Install the NPM package globally:
+
+```bash
+      $ sudo npm -g install jshint
+```
