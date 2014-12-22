@@ -73,26 +73,22 @@ $ rails _rails.version_ new project_name
 
 ## Node.js
 
-### Install Node.js:
-
-#### TODO: NVM INSTALL!!!!
-
-  * Add the NodeSource repositories:
+### Install Node.js via NVM:
 
 ```bash
-      $ curl -sL https://deb.nodesource.com/setup | sudo bash -
+  $ curl https://raw.githubusercontent.com/creationix/nvm/v0.20.0/install.sh | bash
+  $ source ~/.bashrc
 ```
 
-  * Install Node.js:
+### Install the latest stable version of Node.js:
 
 ```bash
-      $ sudo apt-get install -y nodejs
+  $ nvm install stable
+  $ nvm alias default stable
 ```
 
 ### Install JSHint:
 
-  * Install the NPM package globally:
-
 ```bash
-      $ sudo npm -g install jshint
+  $ npm -g install jshint
 ```
