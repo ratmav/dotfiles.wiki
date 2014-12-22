@@ -75,6 +75,8 @@ $ rails _rails.version_ new project_name
 
 ### Install Node.js:
 
+#### TODO: NVM INSTALL!!!!
+
   * Add the NodeSource repositories:
 
 ```bash
