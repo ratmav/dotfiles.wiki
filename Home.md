@@ -7,3 +7,5 @@
 * [Generating Your SSH Key](Generating Your SSH Key)
 
 * [Tools](Tools)
+
+* [Hosting a Remote Git Repository](Hosting a Remote Git Repository)
