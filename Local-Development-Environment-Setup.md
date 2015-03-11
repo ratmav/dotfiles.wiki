@@ -1,6 +1,6 @@
 # Ubuntu Setup
 
-_Tested on Ubuntu 14.04 LTS_
+_Tested on Ubuntu 14.04 LTS and Fedora 21_
 
 ## Ruby and Bundler
 
