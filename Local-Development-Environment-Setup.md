@@ -71,6 +71,10 @@ $ rails _rails.version_ new project_name
 
     > `rbenv global ruby.version.patch` sets the default Ruby version, which is used when something like the `.ruby-version` file is not present.
 
+  * **How to Clear out Gems**
+
+    > `for i in ``` `gem list --no-versions` ```; do gem uninstall -aIx $i; done && gem install bundler`
+
 ## Node.js
 
 ### Install Node.js via NVM:
