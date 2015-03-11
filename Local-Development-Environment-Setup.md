@@ -1,4 +1,4 @@
-# Ubuntu Setup
+# Local Development Environment Setup
 
 _Tested on Ubuntu 14.04 LTS and Fedora 21_
 
