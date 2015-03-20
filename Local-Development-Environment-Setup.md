@@ -1,33 +1,16 @@
 # Local Development Environment Setup
 
-_Tested on Ubuntu 14.04 LTS and Fedora 21_
+_Tested on Ubuntu 14.04 LTS_
 
 ## Ruby and Bundler
 
-### RVM: 
-
-  * Install RVM:
-
-```bash
-      $ curl -#L https://get.rvm.io | bash -s stable --autolibs=3 --auto-dotfiles
-      $ source $HOME/.rvm/scripts/rvm
-```
-
-  * Install Ruby using RVM:
-
-```bash
-      $ rvm install ruby-version.number
-      $ rvm use version.number
-```
-
-  * Create the default gemset:
-
-```bash
-      $ rvm use version.number@project_name --create
-```
-
 ### rbenv
 
+  * Install dependencies:
+
+```bash
+      $ apt-get install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm3 libgdbm-dev
+```
   * Install rbenv:
 
 ```bash
