@@ -56,7 +56,9 @@ $ rails _rails.version_ new project_name
 
   * **How to Clear out Gems**
 
-    > `for i in ``` `gem list --no-versions` ```; do gem uninstall -aIx $i; done && gem install bundler`
+```bash
+    $ for i in `gem list --no-versions`; do gem uninstall -aIx $i; done && gem install bundler
+```
 
 ## Node.js
 
