@@ -44,4 +44,4 @@
 ## Systems Administration and Deployment:
   * [Nagios](http://www.nagios.org/documentation)
   * [Capistrano](http://capistranorb.com/)
-  * [Chef](http://docs.getchef.com/ )
+  * [Ansible](https://github.com/ansible/ansible)
