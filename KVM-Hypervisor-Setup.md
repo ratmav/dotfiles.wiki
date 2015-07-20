@@ -1,5 +1,3 @@
-# KVM Hypervisor Setup
-
 _Tested on Ubuntu 12.04 and 14.04_
 
 ### Verify the CPU and BIOS configuration will support KVM.
