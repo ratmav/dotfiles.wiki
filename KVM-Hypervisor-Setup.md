@@ -33,7 +33,8 @@ $ sudo adduser `id -un` libvirtd
 $ sudo adduser `id -un` kvm
 ```
 >>**Note**: BACKTICKS, NOT QUOTES.
->>**Log out and back in for group associations to take effect.** 
+
+>>**Note**: Log out and back in for group associations to take effect. 
 
 ### Bridge Interface
 
