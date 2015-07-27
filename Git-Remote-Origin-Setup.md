@@ -18,6 +18,7 @@ $ git init
 $ git add *
 $ git commit -m “initial commit"
 ```
+
 ### Initialize the Remote Repository
 
 >```bash
