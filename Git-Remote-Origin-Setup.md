@@ -7,8 +7,9 @@ $ sudo adduser git
 ### Create the Remote Storage Directory
 
 >```bash
-$ sudo mkdir /var/git_repositories
-$ sudo chown git:git /var/git_repositories
+$ sudo su git
+$ cd ~/
+$ mkdir repositories
 ```
 
 ### Create the Local Repository
@@ -24,7 +25,7 @@ $ git commit -m “initial commit"
 
 >```bash
 $ sudo su git
-$ cd /var/git_repositories
+$ cd ~/repositories
 $ mkdir <PROJECT NAME />.git
 $ cd <PROJECT NAME />.git
 $ git --bare init
@@ -38,6 +39,13 @@ $ exit
 
 >```bash
 $ cd <PROJECT DIRECTORY />
-$ git remote add origin ssh://git@your.domain.name/var/git_repositories/<PROJECT NAME />.git
+$ git remote add origin ssh://git@your.domain.name/home/git/repositories/<PROJECT NAME />.git
 $ git push origin master
 ```
+
+### Disable/Enable Shell Git Shell Access
+
+>```bash
+$ sudo vi /etc/passwd
+```
+>>Change the `git` user's shell from `/bin/bash` to `/usr/bin/git-shell` to disable, vice versa to enable.
