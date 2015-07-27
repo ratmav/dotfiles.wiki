@@ -35,7 +35,7 @@ $ exit
   
 ### Push Local to Remote
 
-```bash
+>```bash
 $ cd <PROJECT DIRECTORY />
 $ git remote add origin ssh://git@redmine.vizziatech.net:8888/var/git_repositories/<PROJECT NAME />.git
 $ git push origin master
