@@ -137,7 +137,7 @@ $ virsh pool-start images
 
 ## Copy "Gold" Images
 
-* Gold VM images (*ubuntu-14-04*, etc.) go in @/home/deployment-user/kvm_storage/images@.
-* Bootable OS install ISO images go in @/home/deployment-user/kvm_storage/isos@.
+* Gold VM images (`*.img`) go in `/home/deployment-user/kvm_storage/images`.
+* Bootable OS install ISO images go in `/home/deployment-user/kvm_storage/isos`.
 
 **NOTE**: Any files moved into the `kvm_storage/images` or `kvm_storage/isos` directories will be automagically chwon'd by root.
