@@ -1,46 +1,48 @@
-_Tested on Ubuntu 12.04 and 14.04_
+**NOTE**: Tested on Ubuntu 12.04 and 14.04. Assumes a `deployment-user` with admin rights.
 
-### Verify the CPU and BIOS KVM Support
 
->```bash
+# KVM Installation
+
+## Verify the CPU and BIOS KVM Support
+
+```bash
 $ egrep -c '(vmx|svm)' /proc/cpuinfo
 ```
->>**Note**:Output should be “1” or greater. 
+>**NOTE**:Output should be “1” or greater. 
 
->```bash
+```bash
 $ sudo apt-get install cpu-checker
 $ sudo kvm-ok
 ```
->>**Note**: Output should read “INFO: /dev/kvm exists. KVM acceleration can be used.”
+>**NOTE**: Output should read “INFO: /dev/kvm exists. KVM acceleration can be used.”
 
->```bash
+```bash
 $ uname -m
 ```
->>**Note**: Output should read “x86_64.”
+>**NOTE**: Output should read “x86_64.”
 
-### Install Packages
+## Install Packages
 
->```bash
+```bash
 $ sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils
 ```
 
-### Join Required Groups
+## Join Required Groups
 
->```bash
+```bash
 $ sudo adduser `id -un` libvirtd
 $ sudo adduser `id -un` kvm
 ```
->>**Note**: BACKTICKS, NOT QUOTES.
 
->>**Note**: Log out and back in for group associations to take effect. 
+>**NOTE**: Backticks, NOT quotes. Log out and back in for group associations to take effect. 
 
-### Bridge Interface
+## Bridge Interface
 
->```bash
+```bash
 $ sudo vi /etc/network/interfaces
 ```
->>Example file **before**:
->>>```bash
+>Example file **before**:
+>>```bash
 # The loopback network interface
 auto lo
 iface lo inet loopback
@@ -54,8 +56,9 @@ iface eth0 inet static
         gateway 192.168.0.1
         dns-nameservers 8.8.8.8 8.8.4.4
 ```
->>Example file **after**:
->>>```bash
+
+>Example file **after**:
+>>```bash
 # This file describes the network interfaces available on your system
 # and how to activate them. For more information, see interfaces(5).
 # The loopback network interface
@@ -78,15 +81,16 @@ iface br0 inet static
         bridge_maxage 12
         bridge_stp off
 ```
->>>>**Note**: The bridge uses eth0’s original IP.
+>>>**NOTE**: The bridge uses eth0’s original IP.
 
-### Test the Bridge
+## Test the Bridge
 
->```bash
+```bash
 $ sudo ifup --no-act br0
 ```
->>**Note**: Expected output: 
->>>```bash
+
+>**NOTE**: Expected output: 
+>>```bash
 run-parts  /etc/network/if-pre-up.d
 ip addr add 192.168.1.10/255.255.255.0 broadcast 192.168.1.255    dev br0 label br0
 ip link set dev br0   up
@@ -94,46 +98,46 @@ ip link set dev br0   up
 run-parts  /etc/network/if-up.d
 ```
 
-### Restart the Hypervisor
+## Restart the Hypervisor
 
->```bash
+```bash
 $ sudo shutdown -r now
 ```
 
-### Locally Install [Virtual Machine Manager](https://virt-manager.org/)
+# Create Storage Pools
 
->```bash
-$ sudo apt-get install virt-manager
-```
+## Define Storage Pools
 
-#### Connecting to a Hypervisor Over SSH
+<pre>
+$ virsh pool-define-as isos dir - - - - "/home/deployment-user/kvm_storage/isos"
+$ virsh pool-define-as images dir - - - - "/home/deployment-user/kvm_storage/images"
+</pre>
 
->“File” 
->> “Add Connection”
->>>Check “Connect to remote host”
->>>>“Method:” = SSH
->>>>“Username:” = your SSH username
->>>>“Hostname:” = the host machine’s IP and port (xxx.xxx.xxx.xxx:XXXX)
+## Create Directories
 
-#### Creating Local ISO Storage
+<pre>
+$ mkdir /home/deployment-user/kvm_storage
+$ virsh pool-build isos # Bootable OS ISO images go here.
+$ virsh pool-build images # Guest disk images, including "golden" images go here.
+</pre>
 
->Transfer the guest OS installation .iso image to the hypervisor 
->Add the storage pool to the HOST from the Virtual Machine Manager GUI on the CONTROL machine
->>Right-click the host machine’s name in the panel.
->>“Details” 
->>>> “Storage” Tab 
->>>>> green plus button in bottom left:
->>>>>>“Add Storage Pool” Dialog:
->>>>>>>“Name:” = kvm_storage
->>>>>>>“Type:” = “dir: Filesystem Directory”
->>>>>>>Click “”Forward”
->>>>>>>“Target Path”: /path/to/your/kvm_storage
+## Autostart Storage Pools
 
->Move the .iso to ~/kvm_storage on the hypervisor.
+<pre>
+$ virsh pool-autostart isos
+$ virsh pool-autostart images
+</pre>
 
-#### Configure the VM to Start at Boot
+## Start Storage Pools
 
->```bash
-$ virsh -c qemu:///system list
-$ virsh -c qemu:///system autostart <VM NAME />
-```
+<pre>
+$ virsh pool-start isos
+$ virsh pool-start images
+</pre>
+
+## Copy "Gold" Images
+
+* Gold VM images (*ubuntu-14-04*, etc.) go in @/home/deployment-user/kvm_storage/images@.
+* Bootable OS install ISO images go in @/home/deployment-user/kvm_storage/isos@.
+
+**NOTE**: Any files moved into the `kvm_storage/images` or `kvm_storage/isos` directories will be automagically chwon'd by root.
