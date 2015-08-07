@@ -32,14 +32,16 @@ ansible
   file:
     dest: "{{ key_file | dirname }}"
     mode: 0700
-    owner: fanout
+    owner: application-user
+    group: application-user
     state: directory
 - name: Install ssh key
   copy:
     content: "{{ ssh_key }}"
     dest: "{{ key_file }}"
     mode: 0600
-    owner: fanout
+    owner: application-user
+    group: application-user
 ```
 
 ### `key.yml`
