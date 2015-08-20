@@ -3,7 +3,7 @@ _Tested on Ubuntu 14.04 LTS_
 ### Install [rbenv](https://github.com/sstephenson/rbenv)
 
 ```bash
-      $ apt-get install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm3 libgdbm-dev
+      $ sudo apt-get install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm3 libgdbm-dev
       $ git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
       $ echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
       $ echo 'eval "$(rbenv init -)"' >> ~/.bashrc
