@@ -51,7 +51,7 @@ Here's what you should do:
 
     ```sh
     cd ~
-    hg clone https://code.google.com/p/vim/
+    git clone git@github.com:vim/vim.git
     cd vim
     ./configure --with-features=huge \
                 --enable-multibyte \
