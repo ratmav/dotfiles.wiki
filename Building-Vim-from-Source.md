@@ -1,4 +1,4 @@
-_Taken from [Valloric's YouCompleteMe wiki](https://github.com/Valloric/YouCompleteMe/wiki/Building-Vim-from-source)_:
+_Based on [Valloric's YouCompleteMe wiki](https://github.com/Valloric/YouCompleteMe/wiki/Building-Vim-from-source)_:
 
 Compiling Vim from source is actually not that difficult.
 Here's what you should do:
