@@ -12,6 +12,7 @@ $ source ./hacking/env-setup -q # It's a good idea to add this to your ~/.bashrc
 # Install `pip` and Python Modules
 
 ```bash
+$ sudo apt-get install python-dev python-setuptools
 $ sudo easy_install pip
 $ sudo pip install paramiko PyYAML Jinja2 httplib2 six
 ```
