@@ -1,1 +1,5 @@
-# Welcome to the `dotfiles` wiki!
+# Welcome to the Dotfiles wiki!
+
+## Ansible
+
+* [[Setup | Ansible Setup]]
