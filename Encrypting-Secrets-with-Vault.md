@@ -1,10 +1,10 @@
 **NOTE**: There is a weakness with this approach - the private SSH key used for the clone can't have a passphrase. There are probably ways to work around this, but it may be a simpler approach to just clone as the user Ansible is connecting as (with your forwarded SSH key), then `mv` and `chown` the source as needed.
 
-# Problem
+## Problem
 
 Ansible can be configured (and is in the `ansible.cfg.template` file) to forward user's SSH key for use on remote hosts. This works fine for running commands remotely where said key is authorized, but the situation becomes more complex when multiple users are involved. Consider the situation where Ansible is connecting as `root` or an admin user, but the application should be running under another user with lowered privileges. This non-admin user, especially if it's freshly  created as part of a deployment process, won't have a key that is authorized to pull code from remote repositories.
 
-# Solution
+## Solution
 
 Ansible has a feature called [Ansible Vault](http://docs.ansible.com/ansible/playbooks_vault.html), which can be used to encrypt Ansible YAML files. This includes private SSH keys. So, instead of keeping a copy of a private SSH key in the playbook repository, the key is stored with any other relevant variables in an encrypted YAML file. The file is decrypted when running associated playbooks using a passphrase.
 
