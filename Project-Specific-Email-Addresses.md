@@ -1,4 +1,4 @@
-# Project-Specific Git Emails 
+# Project Specific Email Addresses 
 
 ## Create the Global Alias:
 ```bash
