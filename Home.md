@@ -14,6 +14,7 @@
 * [[Git Remote Origin Setup | Git Remote Origin Setup]]
 * [[Importing a SSH Key | Importing a SSH Key]]
 * [[Project-Specific Email Addresses | Project-Specific Email Addresses]]
+* [[Creating a New Branch | Creating a New Branch]]
 
 ## Ansible
 
