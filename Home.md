@@ -1,31 +1,28 @@
 # Welcome to the Dotfiles wiki!
 
-## SSH
+## General
+
+### SSH
 
 * [[Generating Your SSH Key | Generating Your SSH Key]]
+* [[Importing a SSH Key | Importing a SSH Key]]
 
-## Vim
+### Vim
 
 * [[Building Vim from Source | Building Vim from Source]]
 * [[Vim Tricks | Vim Tricks]]
 
-## [Git](https://git-scm.com/book/en/v2)
+### [Git](https://git-scm.com/book/en/v2)
 
 * [[Git Remote Origin Setup | Git Remote Origin Setup]]
-* [[Importing a SSH Key | Importing a SSH Key]]
 * [[Project-Specific Email Addresses | Project-Specific Email Addresses]]
 * [[Working with Branches | Working with Branches]]
 
-## [Ansible](http://docs.ansible.com/ansible/index.html)
-
-* [[Setup | Ansible Setup]]
-* [[Encrypting Secrets with Vault | Encrypting Secrets with Vault]]
-
 ## Development
 
-### TODO: Python
+## TODO: Python
 
-### Ruby
+## Ruby
 
 * [[Rbenv and Ruby Setup | Rbenv and Ruby Setup]]
 
@@ -35,17 +32,26 @@
 
 * [[NVM and Node.js Setup | NVM and Node.js Setup]]
 
-## Server Administration
+## Operations
+
+### [Ansible](http://docs.ansible.com/ansible/index.html)
+
+* [[Setup | Ansible Setup]]
+* [[Encrypting Secrets with Vault | Encrypting Secrets with Vault]]
+
+### [AWS](https://aws.amazon.com/documentation/)
+
+### Server Administration
 
 * [[Passwordless Sudo | Passwordless Sudo]]
 
-### Virtualization
+#### Virtualization
 
-#### KVM
+##### KVM
 
 * [[KVM Hypervisor Setup | KVM Hypervisor Setup]]
 
-#### [Docker](https://docs.docker.com/)
+##### [Docker](https://docs.docker.com/)
 
 * [[ Installing Docker | Installing Docker ]]
 * [[ Using Docker | Using Docker ]]
