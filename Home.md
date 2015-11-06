@@ -9,14 +9,14 @@
 * [[Building Vim from Source | Building Vim from Source]]
 * [[Vim Tricks | Vim Tricks]]
 
-## Git
+## [Git](https://git-scm.com/book/en/v2)
 
 * [[Git Remote Origin Setup | Git Remote Origin Setup]]
 * [[Importing a SSH Key | Importing a SSH Key]]
 * [[Project-Specific Email Addresses | Project-Specific Email Addresses]]
 * [[Working with Branches | Working with Branches]]
 
-## Ansible
+## [Ansible](http://docs.ansible.com/ansible/index.html)
 
 * [[Setup | Ansible Setup]]
 * [[Encrypting Secrets with Vault | Encrypting Secrets with Vault]]
@@ -45,7 +45,7 @@
 
 * [[KVM Hypervisor Setup | KVM Hypervisor Setup]]
 
-#### Docker
+#### [Docker](https://docs.docker.com/)
 
 * [[ Installing Docker | Installing Docker ]]
 * [[ Using Docker | Using Docker ]]
