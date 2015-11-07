@@ -18,7 +18,7 @@ _Tested on Ubuntu 14.04 LTS_
       # NOTE: Only use "global" to set the default Ruby version when a ".ruby-version" file is not present.
       $ rbenv global ruby.version-patch
       # NOTE: Bundler has to be installed for each new Ruby version.
-      $ gem install bundler
+      $ gem install bundler --no-ri --no-rdoc
       # NOTE: Every time new gems, etc. are installed, "rehash" MUST be called.
       $ rbenv rehash
 ```
