@@ -1,3 +1,17 @@
+# Ignore Files Globally
+
+```bash
+git config --global core.excludesfile '~/.gitignore_global'
+```
+
+## Example `.gitignore_global`
+
+```bash
+# Vim buffers.
+*.swp
+*.swo
+```
+
 # Project Specific Email Addresses 
 
 ## Create the Global Alias:
