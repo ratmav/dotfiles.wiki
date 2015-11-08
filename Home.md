@@ -15,7 +15,7 @@
 ### [Git](https://git-scm.com/book/en/v2)
 
 * [[ Git Remote Origin Setup | Git Remote Origin Setup ]]
-* [[ Project-Specific Email Addresses | Project-Specific Email Addresses ]]
+* [[ Local Git Setup Tips | Local Git Setup Tips ]]
 * [[ Working with Branches | Working with Branches ]]
 
 ## Development
