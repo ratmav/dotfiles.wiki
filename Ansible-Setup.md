@@ -40,7 +40,7 @@ $ git submodule update --init --recursive
 **NOTE**: Assumes a correct entry for `your_remote_host` in the local `ansible_hosts` file. Also assumes that the local user's SSH key is authorized on `your_remote_host`.
 
 ```bash
-$ ansible your_remote_host -m ping
+$ ansible localhost -m ping
 ```
 
 ## Expected Result:
