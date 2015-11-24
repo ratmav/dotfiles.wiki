@@ -38,6 +38,7 @@ $ exit
 ### Push Local to Remote
 
 >```bash
+# NOTE: Done on local machine; everything else is done on remote host.
 $ cd <PROJECT DIRECTORY />
 $ git remote add origin ssh://git@your.domain.name/home/git/repositories/<PROJECT NAME />.git
 $ git push origin master
