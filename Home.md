@@ -20,8 +20,6 @@
 
 ## Development
 
-## TODO: Python
-
 ## Ruby
 
 * [[ Rbenv and Ruby Setup | Rbenv and Ruby Setup ]]
