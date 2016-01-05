@@ -17,6 +17,7 @@
 * [[ Git Remote Origin Setup | Git Remote Origin Setup ]]
 * [[ Local Git Setup Tips | Local Git Setup Tips ]]
 * [[ Working with Branches | Working with Branches ]]
+* [[ Hard-Hat Rebasing | Hard-Hat Rebasing ]]
 
 ## Development
 
