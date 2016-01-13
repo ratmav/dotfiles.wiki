@@ -46,11 +46,11 @@
 
 #### Virtualization
 
-##### KVM (Production)
+##### KVM
 
-* [[ KVM Hypervisor Setup | KVM Hypervisor Setup ]]
+* [[ Ubuntu | Ubuntu KVM Hypervisor Setup ]]
+* [[ CentOS | CentOS KVM Hypervisor Setup ]]
 
-##### VirtualBox (Local Development)
 
 ###### All SSL Certificates are Expiring
 
