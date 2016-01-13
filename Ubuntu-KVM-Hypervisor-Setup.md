@@ -1,6 +1,5 @@
 **NOTE**: Tested on Ubuntu 12.04 and 14.04. Assumes a `deployment-user` with admin rights.
 
-
 # KVM Installation
 
 ## Verify the CPU and BIOS KVM Support
