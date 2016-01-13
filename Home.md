@@ -48,9 +48,20 @@
 
 ##### KVM
 
+###### Hypervisor Setup
+
 * [[ Ubuntu | Ubuntu KVM Hypervisor Setup ]]
 * [[ CentOS | CentOS KVM Hypervisor Setup ]]
 
+###### [[ Using KVM | Using KVM ]]
+
+##### [Docker](https://docs.docker.com/)
+
+* [[ Installing Docker | Installing Docker ]]
+* [[ Using Docker | Using Docker ]]
+* [[ Private Registry Build Log | Private Registry Build Log ]]
+
+##### VirtualBox
 
 ###### All SSL Certificates are Expiring
 
@@ -59,9 +70,3 @@ This is probably due to the VM syncing it's clock with host hardware, and runnin
 ```bash
 VBoxManage setextradata "VM name" "VBoxInternal/Devices/VMMDev/0/Config/GetHostTimeDisabled" 1
 ```
-
-##### [Docker](https://docs.docker.com/)
-
-* [[ Installing Docker | Installing Docker ]]
-* [[ Using Docker | Using Docker ]]
-* [[ Private Registry Build Log | Private Registry Build Log ]]
