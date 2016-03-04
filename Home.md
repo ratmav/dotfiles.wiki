@@ -73,4 +73,4 @@ VBoxManage setextradata "VM name" "VBoxInternal/Devices/VMMDev/0/Config/GetHostT
 
 ## Random Quirks
 
-### [[ Ubuntu 15.10 | Ubuntu 15.10 ]]
+* [[ Ubuntu 15.10 | Ubuntu 15.10 ]]
