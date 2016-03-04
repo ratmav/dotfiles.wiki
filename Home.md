@@ -70,3 +70,7 @@ This is probably due to the VM syncing it's clock with host hardware, and runnin
 ```bash
 VBoxManage setextradata "VM name" "VBoxInternal/Devices/VMMDev/0/Config/GetHostTimeDisabled" 1
 ```
+
+## Random Quirks
+
+### [[ Ubuntu 15.10 | Ubuntu 15.10 ]]
