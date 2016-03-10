@@ -43,7 +43,7 @@
 ### Systems Administration
 
 * [[ Passwordless Sudo | Passwordless Sudo ]]
-* [[ ClamAM | ClamAV ]]
+* [[ ClamAV | ClamAV ]]
 
 #### Virtualization
 
