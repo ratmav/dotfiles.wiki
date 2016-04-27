@@ -1,6 +1,6 @@
 *NOTE*: Tested on Ubuntu and Debian derivatives.
 
-# Install Dependences
+# Install Dependencies
 
 ```bash
 $ sudo apt-get install libncurses5-dev libgnome2-dev libgnomeui-dev \
