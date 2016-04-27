@@ -15,7 +15,7 @@ $ sudo apt-get install libncurses5-dev libgnome2-dev libgnomeui-dev \
 $ sudo apt-get remove vim vim-runtime gvim
 ```
 
-# Clone Vim Source
+# Clone and Build Vim
 
 ```bash
 $ git clone git@github.com:vim/vim.git
