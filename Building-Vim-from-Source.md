@@ -21,15 +21,16 @@ $ sudo apt-get remove vim vim-runtime gvim
 $ git clone git@github.com:vim/vim.git
 $ cd ./vim
 $ ./configure --with-features=huge \
+              --with-python-config-dir=/usr/lib/python2.7/config \
               --enable-multibyte \
               --enable-rubyinterp \
               --enable-pythoninterp \
-              --with-python-config-dir=/usr/lib/python2.7/config \
               --enable-perlinterp \
               --enable-luainterp \
-              --enable-gui=gtk2 --enable-cscope --prefix=/usr
+              --enable-cscope \
+              --prefix=/usr
 $ make VIMRUNTIMEDIR=/usr/share/vim/vim74
-$ sudo checkinstall
+$ sudo make install
 ```
 
 # Set Vim as the Default Editor
