@@ -53,6 +53,7 @@
 
 * [[ Ubuntu | Ubuntu KVM Hypervisor Setup ]]
 * [[ CentOS | CentOS KVM Hypervisor Setup ]]
+* [[ Debian | Debian KVM Hypervisor Setup ]]
 
 ###### [[ Using KVM | Using KVM ]]
 
