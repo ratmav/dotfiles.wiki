@@ -5,7 +5,7 @@
 ```bash
 $ git checkout -b issue_branch # Creates local branch.
 $ git push -u remote_name issue_branch # Creates remote branch.
-$ git branch --set-upstream remote_name/issue_branch issue_branch # Links local branch to remote branch.
+$ git branch --set-upstream-to=remote_name/issue_branch issue_branch # Links local branch to remote branch.
 ```
 
 # Work the issue in the issue branch.
