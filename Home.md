@@ -1,21 +1,19 @@
-# Welcome to the Dotfiles wiki!
-
-## General
+# General
 
 * [[ SSH Key Management | SSH Key Management ]]
 * [[ Git | Git ]]
 
-## Development
+# Development
 
 * [[ Node | Node ]]
 * [[ Python | Python ]]
 * [[ Ruby | Ruby ]]
 * [[ Bash | Bash ]]
 
-## Systems Administration
+# Systems Administration
 
 * [[ ClamAV | ClamAV ]]
 * [[ KVM | KVM ]]
 * [[ Docker | Docker ]]
 
-## [[ Miscellaneous | Miscellaneous ]]
+# [[ Miscellaneous | Miscellaneous ]]

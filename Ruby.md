@@ -1,10 +1,8 @@
-# Ruby
-
 **TODO**: Convert from Ubuntu to Fedora.
 
-## Install
+# Install
 
-### Install [rbenv](https://github.com/sstephenson/rbenv)
+## Install [rbenv](https://github.com/sstephenson/rbenv)
 
 ```bash
 $ sudo apt-get install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm3 libgdbm-dev
@@ -15,7 +13,7 @@ $ git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-
 $ source ~/.bashrc
 ```
 
-### Install Ruby and Bundler
+## Install Ruby and Bundler
 
 ```bash
 $ rbenv install ruby.version-patch
@@ -27,13 +25,13 @@ $ gem install bundler --no-ri --no-rdoc
 $ rbenv rehash
 ```
 
+## Notes
+
 ### Removing All Gems for the Current Ruby Version
 
 ```bash
 $ for i in `gem list --no-versions`; do gem uninstall -aIx $i; done && gem install bundler
 ```
-
-## Notes
 
 ### `rbenv` and Binstubs:
 

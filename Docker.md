@@ -1,5 +1,3 @@
-# Docker
-
 # Private Registry Build
 
 ## Host Details

@@ -1,18 +1,16 @@
-# Git
-
-## Remote Git Host/Server
+# Remote Git Host/Server
 
 **NOTE**: Access to remote repositories is managed via [[ authorized SSH keys | SSH Key Management ]] for the `git` user on the remote host.
 
-### Setup
+## Setup
 
-#### Create the Remote Git User
+### Create the Remote Git User
 
 ```bash
 $ sudo adduser git
 ```
 
-#### Create the Remote Storage Directory
+### Create the Remote Storage Directory
 
 ```bash
 $ sudo su git
@@ -20,7 +18,7 @@ $ cd ~/
 $ mkdir repositories
 ```
 
-#### Initialize the Remote Repository
+### Initialize the Remote Repository
 
 ```bash
 $ sudo su git
@@ -34,22 +32,22 @@ $ find objects -type d -exec chmod 02770 {} \;
 $ exit
 ```
 
-### Disable/Enable Shell Git Shell Access
+## Disable/Enable Shell Git Shell Access
 
 ```bash
 $ sudo vi /etc/passwd
 ```
 >Change the `git` user's shell from `/bin/bash` to `/usr/bin/git-shell` to disable, vice versa to enable.
 
-## Local Git Client
+# Local Git Client
 
-### Global `.gitignore`
+## Global `.gitignore`
 
 ```bash
 $ git config --global core.excludesfile '~/.gitignore_global'
 ```
 
-#### Example
+### Example
 
 ```bash
 # Vim buffers.
@@ -57,24 +55,24 @@ $ git config --global core.excludesfile '~/.gitignore_global'
 *.swo
 ```
 
-### Project Specific Email Addresses
+## Project Specific Email Addresses
 
-#### Create the Global Alias:
+### Create the Global Alias:
 
 ```bash
 $ git config --global alias.workprofile 'config user.email "user@work-email.com"'
 ```
 
-#### Use the Alias in Appropriate Projects:
+### Use the Alias in Appropriate Projects:
 
 ```bash
 $ cd project-name
 $ git workprofile
 ```
 
-### Local Repository Management
+## Local Repository Management
 
-#### Create Local Repository
+### Create Local Repository
 
 ```bash
 $ cd project-name
@@ -83,7 +81,7 @@ $ git add *
 $ git commit -m “initial commit"
 ```
 
-#### Push Local Repository to Remote Host/Server
+### Push Local Repository to Remote Host/Server
 
 ```bash
 $ cd project-name
@@ -91,7 +89,7 @@ $ git remote add origin ssh://git@your.domain.name/home/git/repositories/project
 $ git push origin master
 ```
 
-#### Create Branch
+### Create Branch
 
 ```bash
 $ cd project-name
@@ -100,9 +98,9 @@ $ git push -u origin branch-name
 $ git branch --set-upstream-to=origin/branch-name
 ```
 
-#### Sync Branch with `master`
+### Sync Branch with `master`
 
-##### Merging from `master`
+#### Merging from `master`
 
 ```bash
 $ cd project-name
@@ -115,7 +113,7 @@ $ git merge master
 $ git push origin branch-name
 ```
 
-##### Rebasing on `master`
+#### Rebasing on `master`
 
 ```bash
 $ cd project-name
@@ -129,11 +127,11 @@ $ git diff # Confirm expected changes, resolve conflicts, etc.
 $ git push origin branch-name --force
 ```
 
-###### A Note on `--force`
+##### A Note on `--force`
 
 Typically, `rebase` is used to groom Git logs so those logs provide a more meainingful history of work on the project. This means that history is typically overwritten on a rebase, which means that a local working copy is going to diverge from the remote. In that case, `--force` is required to overwrite the history on the remote to match the local working copy. This introduces a smaller margin for error, so measure twice and cut once.
 
-#### Merging Branch to `master`
+### Merging Branch to `master`
 
 ```bash
 $ cd project-name
@@ -146,16 +144,16 @@ $ git merge branch-name
 $ git push origin master
 ```
 
-#### Branch Cleanup
+### Branch Cleanup
 
-##### Remove Remote Branch
+#### Remove Remote Branch
 
 ```bash
 $ cd project-name
 $ git push --delete origin branch-name
 ```
 
-##### Remove Local Branch
+#### Remove Local Branch
 
 ```bash
 $ cd project-name
