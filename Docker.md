@@ -1,9 +1,13 @@
-# Host Details
+# Docker
+
+# Private Registry Build
+
+## Host Details
 
 * OS: **CentOS 7**
 * User: `root`
 
-# Install Docker
+## Install Docker
 
 ```bash
 $ yum update # Update packages.
@@ -16,9 +20,9 @@ $ systemctl enable docker # Start Docker on boot.
 $ docker run hello-world # Test Docker install.
 ```
 
-# Configure Registry
+## Configure Registry
 
-**NOTE**: Configured to use AWS S3.
+**NOTE**: Configured to use AWS S3 for image storage.
 
 Config File Example:
 
@@ -45,7 +49,7 @@ health:
     threshold: 3
 ```
 
-# Authentication
+## Authentication
 
 * User: `your-docker-user`
 * Pass: `your-docker-password`
@@ -55,7 +59,7 @@ $ mkdir auth
 $ docker run --entrypoint htpasswd registry:2 -Bbn your-docker-user your-docker-password > auth/htpasswd
 ```
 
-# Start and Create Registry Container
+## Start and Create Registry Container
 
 ```bash
 # Auth and TLS information are included in the container as mounted volumes.
@@ -71,7 +75,7 @@ $ docker run -d -p 5000:5000 --restart=always --name registry \
   registry:2
 ```
 
-## Adding Registry Users
+## Add Registry Users
 
 ```bash
 # Stop the registry container:
@@ -93,8 +97,6 @@ $ docker run -d -p 5000:5000 --restart=always --name registry \
   registry:2
 ```
 
-## Removing Registry Users
+## Remove Registry Users
 
 Just remove a given user's entry from the `/root/auth/htpasswd` file.
-
-**NOTE**: See [[ Using Docker | Using Docker ]] for information on how to work with the registry container.
